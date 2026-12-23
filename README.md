@@ -14,6 +14,7 @@
 
 ## Currently working on
 - 👓 Android @ **Walmart** – Health & Wellness Experiences
+- 🚗 [**OpenDH**](https://github.com/Open-DH) – Modern software for the Hyundai Genesis head unit
 - 🧰 Home-lab tinkerer – Synology/Docker
 
 ## Tech I ship with
