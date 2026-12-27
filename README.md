@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Typing header -->
-  <h1 align="center">Hi there 👋, I'm Adnan</h1>
+  <h1 align="center">Hey, I'm Adnan 👋</h1>
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=700&lines=Android+Developer+%F0%9F%93%B1;Kotlin+%7C+Jetpack+Compose+%7C+TypeScript;Walmart+Health+%26+Wellness;Home+lab+enthusiast" alt="Typing SVG" />
 
   <!-- Quick badges -->
@@ -12,12 +12,25 @@
 
 </div>
 
-## Currently working on
-- 👓 Android @ **Walmart** – Health & Wellness Experiences
-- 🚗 [**OpenDH**](https://github.com/Open-DH) – Modern software for the Hyundai Genesis head unit
-- 🧰 Home-lab tinkerer – Synology/Docker
+I'm an Android engineer at Walmart working on Digital Pharmacy and Vision Center.
+
+I'm into cars, self-hosting, open-source software and lately a lot of AI agent development.
+
+## What I'm working on
+
+🚗 **[OpenDH](https://github.com/Open-DH)** — I originally set out to get CarPlay working on my 2015 Genesis. Somewhere along the way I ended up building an SDK and emulator for the factory head unit.
+
+🧠 **LifeOS** — A collection of self-hosted services, MCP integrations and shared memory that I use across my AI agents.
+
+🖥️ **Homelab** — Mostly Synology, Docker and finding excuses to buy more hardware.
+
+## Open source
+
+- [AFFiNE MCP Server](https://github.com/DAWNCR0W/affine-mcp-server/pull/251) — Output schemas for 92 MCP tools.
+- [Surmai](https://github.com/add99o/surmai/pull/9) — MCP support for my fork of a self-hosted travel planner.
 
 ## Tech I ship with
+
 <p>
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=for-the-badge"/>
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=for-the-badge"/>
@@ -40,6 +53,7 @@
 ---
 
 ## Contact
-- 📫 Email: **me@adnanoudeh.com**  
-- 💼 LinkedIn: **linkedin.com/in/adnanoudeh**  
-- 🧪 Personal site: **adnanoudeh.com**
+
+- 📫 [me@adnanoudeh.com](mailto:me@adnanoudeh.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/adnanoudeh/)
+- 🧪 [adnanoudeh.com](https://adnanoudeh.com)
